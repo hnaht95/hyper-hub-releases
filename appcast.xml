@@ -12,6 +12,19 @@
              insert ở vị trí này. Mỗi entry chứa version + signature +
              download URL của DMG trên GitHub release. -->
         <item>
+            <title>v0.2.64</title>
+            <pubDate>Thu, 17 Dec 2026 09:48:01 +0700</pubDate>
+            <sparkle:version>165</sparkle:version>
+            <sparkle:shortVersionString>0.2.64</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://github.com/hnaht95/hyper-hub-releases/releases/tag/v0.2.64</sparkle:releaseNotesLink>
+            <enclosure
+                url="https://github.com/hnaht95/hyper-hub-releases/releases/download/v0.2.64/HyperHub-0.2.64.dmg"
+                sparkle:edSignature="e/1C5o1caRu1hFlHmB6cZv5TrdK5tPgx1rf5IEmwGFL9nrBVMKN6yX8vNB5OviameFVUXb572Vbq7vANaFDVAg=="
+                length="28229526"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>v0.2.63</title>
             <pubDate>Wed, 16 Dec 2026 09:45:57 +0700</pubDate>
             <sparkle:version>164</sparkle:version>
